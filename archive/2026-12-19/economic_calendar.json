@@ -1,0 +1,2389 @@
+{
+  "start": "2026-12-18",
+  "end": "2026-12-25",
+  "fetched_at": "2026-12-19T17:33:24.183097+00:00",
+  "source": "fxstreet",
+  "countries": [
+    "US",
+    "CA",
+    "EMU",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "CH"
+  ],
+  "impacts_filter": [
+    "HIGH",
+    "MEDIUM"
+  ],
+  "currencies_filter": null,
+  "count": 40,
+  "events": [
+    {
+      "id": "a638339e-4106-4745-adfe-7d9330a0d6c3",
+      "datetime_utc": "2026-12-18T00:00:00",
+      "date": "2026-12-18",
+      "time": "00:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "EU leaders summit",
+      "title": "EU leaders summit",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "4c193186-c1a3-4a9b-96fd-96b246dae061",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "521b7102-5d6e-4ef5-89fa-0ff95e33e2a6",
+      "datetime_utc": "2026-12-18T00:01:00",
+      "date": "2026-12-18",
+      "time": "00:01",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "GfK Consumer Confidence",
+      "title": "GfK Consumer Confidence",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "-22.0",
+      "forecast": "-21.0",
+      "previous": "-22.0",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "86ab275d-83f3-4760-a9f3-3a51f842029f",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "15f2b451-acfe-47d2-8cb9-5dd68a42dc3e",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "GfK Consumer Confidence Survey",
+      "title": "GfK Consumer Confidence Survey",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "-31.2",
+      "forecast": "-29.3",
+      "previous": "-30.2",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "ac03bcb4-2167-4906-aeb6-76a9164839e8",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "a9c58fdb-1497-4080-b6c1-e397d605faa6",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "Producer Price Index (MoM)",
+      "title": "Producer Price Index (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "0.4",
+      "forecast": "-0.1",
+      "previous": "1.4",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "9808b682-ae10-4a70-89f2-5ccec6c33aad",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "1a01dad9-652d-4eb8-b0b7-739e2a2d110e",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "Producer Price Index (YoY)",
+      "title": "Producer Price Index (YoY)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "8.5",
+      "forecast": "8.1",
+      "previous": "8.1",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "6c7aaf26-837f-482f-8482-cc95756a3627",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "f9d06df6-4d55-4946-b1b5-6f61a2a958e8",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "Retail Sales (MoM)",
+      "title": "Retail Sales (MoM)",
+      "impact": "HIGH",
+      "volatility": "HIGH",
+      "actual": "0.3",
+      "forecast": "-0.3",
+      "previous": "0.7",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "9f9b4613-21ff-4cb7-8170-d3f59d2b2fe2",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "e9c7246d-b418-4a02-b111-e05707635a4e",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "Retail Sales (YoY)",
+      "title": "Retail Sales (YoY)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "2.7",
+      "forecast": "2.4",
+      "previous": "2.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "febce648-9291-4b5a-9ab7-c09f7f6c7bfe",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "55732ed4-f034-4f80-a671-9d62241dc058",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "Retail Sales ex-Fuel (MoM)",
+      "title": "Retail Sales ex-Fuel (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "0.1",
+      "forecast": "-0.5",
+      "previous": "0.9",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "514d8c78-f78a-42a3-a150-4fa3091d918f",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "07de2220-0363-426a-87f8-81aeb4d4c186",
+      "datetime_utc": "2026-12-18T07:00:00",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "Retail Sales ex-Fuel (YoY)",
+      "title": "Retail Sales ex-Fuel (YoY)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "2.9",
+      "forecast": "2.6",
+      "previous": "2.5",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "d2447136-aa7c-4643-b524-7def0d379852",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "336de490-50a1-4399-ad3c-03e2907d66fa",
+      "datetime_utc": "2026-12-18T13:30:00",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "country": "CA",
+      "currency": "CAD",
+      "event": "Retail Sales (MoM)",
+      "title": "Retail Sales (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "-1",
+      "forecast": "-1.5",
+      "previous": "0.8",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "fea0737b-54f5-439d-b6f0-b3e0452fa603",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "059efbcb-9f96-4cf1-a759-792bf3974766",
+      "datetime_utc": "2026-12-18T13:30:00",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "country": "CA",
+      "currency": "CAD",
+      "event": "Retail Sales ex Autos (MoM)",
+      "title": "Retail Sales ex Autos (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "-0.4",
+      "forecast": "-0.9",
+      "previous": "1.0",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "e5cccfd6-1d5a-468e-8d79-abadf48d5e66",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "192b6d3c-f2c5-4b67-9ea2-0635c540b6c2",
+      "datetime_utc": "2026-12-18T13:30:00",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Fed's Williams speech",
+      "title": "Fed's Williams speech",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "94b5a38c-5bf5-4f48-b286-1773b8dbeac5",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "2a67d3ce-b38a-4769-9ea7-cb15755b333e",
+      "datetime_utc": "2026-12-18T15:00:00",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "country": "US",
+      "currency": "USD",
+      "event": "Michigan Consumer Expectations Index",
+      "title": "Michigan Consumer Expectations Index",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "58.7",
+      "forecast": "58.8",
+      "previous": "58.8",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "555f4f73-4d16-4817-b068-7a2f70e3fbc8",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "9d9cbe3a-5dc8-4576-926d-29f3e5b823ae",
+      "datetime_utc": "2026-12-18T15:00:00",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "country": "US",
+      "currency": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "title": "Michigan Consumer Sentiment Index",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "56.4",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "608ffc81-99e8-4b1c-b673-633100761034",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "f77bac40-d21f-44e0-959f-c371a412e380",
+      "datetime_utc": "2026-12-18T15:00:00",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "country": "US",
+      "currency": "USD",
+      "event": "UoM 1-year Consumer Inflation Expectations",
+      "title": "UoM 1-year Consumer Inflation Expectations",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "3.5",
+      "forecast": "3.5",
+      "previous": "3.5",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "194c5bef-886a-48a1-aa8e-5ff4067c27ac",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "695bfaea-7a45-4204-89ff-aad50ec59eca",
+      "datetime_utc": "2026-12-18T15:00:00",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "country": "US",
+      "currency": "USD",
+      "event": "UoM 5-year Consumer Inflation Expectation",
+      "title": "UoM 5-year Consumer Inflation Expectation",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": "3.2",
+      "forecast": "3.2",
+      "previous": "3.2",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "375f089e-b51b-4c95-9217-188bb36803f3",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "1d239fd7-beba-4705-8906-bd67383903bd",
+      "datetime_utc": "2026-12-21T11:00:00",
+      "date": "2026-12-21",
+      "time": "11:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "German Buba Monthly Report",
+      "title": "German Buba Monthly Report",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "32b543a2-070c-4b5d-be70-b63da29e6902",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "c98e6b06-fb71-4125-b00d-7f980e670aed",
+      "datetime_utc": "2026-12-21T15:00:00",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "Consumer Confidence",
+      "title": "Consumer Confidence",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "-17.0",
+      "previous": "-16.9",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "1f448283-3319-4405-aebb-3dee56d30b25",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "6f813c00-f5fe-4c23-812a-73b829921cfb",
+      "datetime_utc": "2026-12-22T07:00:00",
+      "date": "2026-12-22",
+      "time": "07:00",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "Gross Domestic Product (QoQ)",
+      "title": "Gross Domestic Product (QoQ)",
+      "impact": "HIGH",
+      "volatility": "HIGH",
+      "actual": null,
+      "forecast": "0.7",
+      "previous": "0.7",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "cafae3e0-3d9a-43f4-876c-ec7490465d3e",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "f2f4f65e-e754-4561-a39e-632f02d21f2d",
+      "datetime_utc": "2026-12-22T07:00:00",
+      "date": "2026-12-22",
+      "time": "07:00",
+      "country": "UK",
+      "currency": "GBP",
+      "event": "Gross Domestic Product (YoY)",
+      "title": "Gross Domestic Product (YoY)",
+      "impact": "HIGH",
+      "volatility": "HIGH",
+      "actual": null,
+      "forecast": "1.9",
+      "previous": "1.9",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "c8e75081-4d7e-4ca3-b29b-968f71a5d480",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "c4f609ba-96bd-42c3-ba91-2888f6f6b777",
+      "datetime_utc": "2026-12-22T13:15:00",
+      "date": "2026-12-22",
+      "time": "13:15",
+      "country": "US",
+      "currency": "USD",
+      "event": "ADP Employment Change 4-week average",
+      "title": "ADP Employment Change 4-week average",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "1.25",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "44cc0a73-7d9a-45aa-a947-2b71882bffc5",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "12f8f9dc-4210-45a9-ae48-4eb0ea7e1805",
+      "datetime_utc": "2026-12-23T08:00:00",
+      "date": "2026-12-23",
+      "time": "08:00",
+      "country": "EMU",
+      "currency": "EUR",
+      "event": "Gross Domestic Product (QoQ)",
+      "title": "Gross Domestic Product (QoQ)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "0.6",
+      "previous": "0.7",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "ebc463c2-2f4a-4535-88f8-d417a1544423",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "42fc0965-a8a0-42f1-84fc-0017bfd9627d",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "CA",
+      "currency": "CAD",
+      "event": "Gross Domestic Product (MoM)",
+      "title": "Gross Domestic Product (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "0.2",
+      "previous": "-0.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "6102c587-1e49-4960-8daa-dbc61505ea69",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "bd94bae2-28e0-4140-8fc9-19bee4ac9692",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+      "title": "Core Personal Consumption Expenditures - Price Index (MoM)",
+      "impact": "HIGH",
+      "volatility": "HIGH",
+      "actual": null,
+      "forecast": "0.2",
+      "previous": "0.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "5d9ff5c8-1e0e-44b8-8d06-4ac39d217bf3",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "8333849d-bc3a-4ad4-ba4f-53ce6a3ba79c",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+      "title": "Core Personal Consumption Expenditures - Price Index (YoY)",
+      "impact": "HIGH",
+      "volatility": "HIGH",
+      "actual": null,
+      "forecast": "3.3",
+      "previous": "3.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "fd5a3b53-db1c-4ec4-8393-ff91ca73a272",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "c3bc9b8a-4219-458f-86c8-97d354b79904",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Core Personal Consumption Expenditures (QoQ)",
+      "title": "Core Personal Consumption Expenditures (QoQ)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "2.5",
+      "previous": "2.5",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "d2eb3078-b22d-4419-aa26-4710268bcdac",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "d535e2ae-4931-4332-8ff1-6b51025fc98d",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Durable Goods Orders",
+      "title": "Durable Goods Orders",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "0.2",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "f1507617-7378-4df3-88f1-c35ae395018a",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "bce888bc-c6d4-45c8-8333-52d4674613e7",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Durable Goods Orders ex Defense",
+      "title": "Durable Goods Orders ex Defense",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "0.4",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "0d872a32-e842-4d0c-8cac-61da3e5c2366",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "9786df41-2ce7-4775-86bf-bba1577eeed4",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Durable Goods Orders ex Transportation",
+      "title": "Durable Goods Orders ex Transportation",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "0.5",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "c3e32c5d-7b1d-4b52-8a13-2fbc9c7711a8",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "a35881ea-8f95-4f27-99d1-fd78893eeb66",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Gross Domestic Product Annualized",
+      "title": "Gross Domestic Product Annualized",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "4.3",
+      "previous": "4.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "5f64264e-5097-4359-b60f-fb9b01229068",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "0016bbcc-9425-4899-a1be-efe70ea4ea15",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Gross Domestic Product Price Index",
+      "title": "Gross Domestic Product Price Index",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "1.8",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "f056cc38-d62a-4a1f-8660-8160867fe480",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "c4bcf9ed-5d44-499d-9d65-df4cc6d7857d",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Initial Jobless Claims",
+      "title": "Initial Jobless Claims",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "181.0",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "9c689bbf-af2a-4f65-81a8-c5f5e2b78d70",
+      "unit": null,
+      "hasHistorical": "True"
+    },
+    {
+      "id": "91152470-fd35-419c-b663-4415c9548ef4",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Nondefense Capital Goods Orders ex Aircraft",
+      "title": "Nondefense Capital Goods Orders ex Aircraft",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "1.2",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "6a8b27d4-ae42-4d33-afeb-c75ff118fc83",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "aae3d45c-d716-42f0-8c67-463b2b45625a",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Personal Consumption Expenditures - Price Index (MoM)",
+      "title": "Personal Consumption Expenditures - Price Index (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "0.0",
+      "previous": "0.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "7da4ac8a-2918-4b66-a532-a6db0b6ce4fe",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "c6b0b6ab-4bc5-486c-8d1d-244c220d7aca",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Personal Consumption Expenditures - Price Index (YoY)",
+      "title": "Personal Consumption Expenditures - Price Index (YoY)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "3.8",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "f3ea3723-c2de-4332-b7a5-1ba539bea3f4",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "89ad942e-db7b-4982-a8d8-7ca656665e22",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Personal Consumption Expenditures Prices (QoQ)",
+      "title": "Personal Consumption Expenditures Prices (QoQ)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "2.1",
+      "previous": "2.1",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "abe8c7b9-6faa-4c4f-8a08-a876c530d80f",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "04962c5f-cd9c-495b-8c2c-aca2f1afa8e4",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Personal Income (MoM)",
+      "title": "Personal Income (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "0.3",
+      "previous": "0.7",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "4e5451a7-1e3b-4f83-8196-6ddba0ac6580",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "0ab24b97-55ed-45ff-92c4-d47e3a925b60",
+      "datetime_utc": "2026-12-23T13:30:00",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "country": "US",
+      "currency": "USD",
+      "event": "Personal Spending",
+      "title": "Personal Spending",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": "0.3",
+      "previous": "0.3",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "f99b9c79-a12b-4edf-ad90-e7ddb7d47db3",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "eedbe494-c11f-478f-ba23-71b839182400",
+      "datetime_utc": "2026-12-23T15:00:00",
+      "date": "2026-12-23",
+      "time": "15:00",
+      "country": "US",
+      "currency": "USD",
+      "event": "New Home Sales Change (MoM)",
+      "title": "New Home Sales Change (MoM)",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": "14.2",
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "13b7ad0a-fea3-4dba-8939-ecd60f692afb",
+      "unit": "%",
+      "hasHistorical": "True"
+    },
+    {
+      "id": "f2ebe0c2-0565-496a-b695-b28c6df00898",
+      "datetime_utc": "2026-12-23T18:30:00",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "country": "CA",
+      "currency": "CAD",
+      "event": "BoC Summary of Deliberations",
+      "title": "BoC Summary of Deliberations",
+      "impact": "MEDIUM",
+      "volatility": "MEDIUM",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "source": "fxstreet",
+      "url": null,
+      "eventId": "446684c9-91cc-4c48-9170-39cbb23cb18e",
+      "unit": null,
+      "hasHistorical": "True"
+    }
+  ],
+  "history": {
+    "5d9ff5c8-1e0e-44b8-8d06-4ac39d217bf3": [
+      {
+        "dateUtc": "2026-01-22T15:00:05Z",
+        "periodDateUtc": "2025-11-01T00:00:00Z",
+        "actual": 0.2,
+        "consensus": 0.2,
+        "previous": 0.2,
+        "date": "2026-01-22"
+      },
+      {
+        "dateUtc": "2026-02-20T13:30:00Z",
+        "periodDateUtc": "2025-12-01T00:00:00Z",
+        "actual": 0.4,
+        "consensus": 0.3,
+        "previous": 0.2,
+        "date": "2026-02-20"
+      },
+      {
+        "dateUtc": "2026-03-13T12:30:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 0.4,
+        "consensus": 0.4,
+        "previous": 0.4,
+        "date": "2026-03-13"
+      },
+      {
+        "dateUtc": "2026-04-09T12:30:00Z",
+        "periodDateUtc": "2026-02-01T00:00:00Z",
+        "actual": 0.4,
+        "consensus": 0.4,
+        "previous": 0.4,
+        "date": "2026-04-09"
+      },
+      {
+        "dateUtc": "2026-04-30T12:30:00Z",
+        "periodDateUtc": "2026-03-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 0.3,
+        "previous": 0.4,
+        "date": "2026-04-30"
+      },
+      {
+        "dateUtc": "2026-05-28T12:30:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 0.2,
+        "consensus": 0.3,
+        "previous": 0.3,
+        "date": "2026-05-28"
+      },
+      {
+        "dateUtc": "2026-06-25T12:30:00Z",
+        "periodDateUtc": "2026-05-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 0.3,
+        "previous": 0.2,
+        "date": "2026-06-25"
+      },
+      {
+        "dateUtc": "2026-07-30T12:30:00Z",
+        "periodDateUtc": "2026-06-01T00:00:00Z",
+        "actual": 0.1,
+        "consensus": 0.2,
+        "previous": 0.3,
+        "date": "2026-07-30"
+      },
+      {
+        "dateUtc": "2026-08-26T12:30:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 0.2,
+        "consensus": 0.2,
+        "previous": 0.1,
+        "date": "2026-08-26"
+      },
+      {
+        "dateUtc": "2026-09-30T12:30:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 0.2,
+        "consensus": 0.3,
+        "previous": 0.2,
+        "date": "2026-09-30"
+      },
+      {
+        "dateUtc": "2026-10-29T12:30:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 0.3,
+        "previous": 0.2,
+        "date": "2026-10-29"
+      },
+      {
+        "dateUtc": "2026-11-25T13:30:00Z",
+        "periodDateUtc": "2026-10-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 0.3,
+        "previous": 0.3,
+        "date": "2026-11-25"
+      }
+    ],
+    "cafae3e0-3d9a-43f4-876c-ec7490465d3e": [
+      {
+        "dateUtc": "2025-06-30T06:00:00Z",
+        "periodDateUtc": "2025-01-01T00:00:00Z",
+        "actual": 0.7,
+        "consensus": 0.7,
+        "previous": 0.7,
+        "date": "2025-06-30"
+      },
+      {
+        "dateUtc": "2025-08-14T06:00:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 0.1,
+        "previous": 0.7,
+        "date": "2025-08-14"
+      },
+      {
+        "dateUtc": "2025-09-30T06:00:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 0.3,
+        "previous": 0.3,
+        "date": "2025-09-30"
+      },
+      {
+        "dateUtc": "2025-11-13T07:00:00Z",
+        "periodDateUtc": "2025-07-01T00:00:00Z",
+        "actual": 0.1,
+        "consensus": 0.2,
+        "previous": 0.3,
+        "date": "2025-11-13"
+      },
+      {
+        "dateUtc": "2025-12-22T07:00:00Z",
+        "periodDateUtc": "2025-07-01T00:00:00Z",
+        "actual": 0.1,
+        "consensus": 0.1,
+        "previous": 0.1,
+        "date": "2025-12-22"
+      },
+      {
+        "dateUtc": "2026-02-12T07:00:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 0.1,
+        "consensus": 0.2,
+        "previous": 0.1,
+        "date": "2026-02-12"
+      },
+      {
+        "dateUtc": "2026-03-31T06:00:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 0.1,
+        "consensus": 0.1,
+        "previous": 0.1,
+        "date": "2026-03-31"
+      },
+      {
+        "dateUtc": "2026-05-14T06:00:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 0.6,
+        "consensus": 0.6,
+        "previous": 0.1,
+        "date": "2026-05-14"
+      },
+      {
+        "dateUtc": "2026-06-30T06:00:00Z",
+        "periodDateUtc": "2025-01-01T00:00:00Z",
+        "actual": 0.6,
+        "consensus": 0.6,
+        "previous": 0.6,
+        "date": "2026-06-30"
+      },
+      {
+        "dateUtc": "2026-08-13T06:00:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 0.4,
+        "consensus": 0.4,
+        "previous": 0.6,
+        "date": "2026-08-13"
+      },
+      {
+        "dateUtc": "2026-09-30T06:00:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 0.5,
+        "consensus": 0.4,
+        "previous": 0.4,
+        "date": "2026-09-30"
+      },
+      {
+        "dateUtc": "2026-11-12T07:00:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 0.7,
+        "consensus": 0.7,
+        "previous": 0.5,
+        "date": "2026-11-12"
+      }
+    ],
+    "9f9b4613-21ff-4cb7-8170-d3f59d2b2fe2": [
+      {
+        "dateUtc": "2026-01-23T07:00:00Z",
+        "periodDateUtc": "2025-12-01T00:00:00Z",
+        "actual": 0.4,
+        "consensus": -0.1,
+        "previous": -0.1,
+        "date": "2026-01-23"
+      },
+      {
+        "dateUtc": "2026-02-20T07:00:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 1.8,
+        "consensus": 0.2,
+        "previous": 0.4,
+        "date": "2026-02-20"
+      },
+      {
+        "dateUtc": "2026-03-27T07:00:00Z",
+        "periodDateUtc": "2026-02-01T00:00:00Z",
+        "actual": -0.4,
+        "consensus": -0.8,
+        "previous": 1.8,
+        "date": "2026-03-27"
+      },
+      {
+        "dateUtc": "2026-04-24T06:00:00Z",
+        "periodDateUtc": "2026-03-01T00:00:00Z",
+        "actual": 0.7,
+        "consensus": 0.2,
+        "previous": -0.4,
+        "date": "2026-04-24"
+      },
+      {
+        "dateUtc": "2026-05-22T06:00:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": -1.3,
+        "consensus": -0.6,
+        "previous": 0.7,
+        "date": "2026-05-22"
+      },
+      {
+        "dateUtc": "2026-06-19T06:00:00Z",
+        "periodDateUtc": "2026-05-01T00:00:00Z",
+        "actual": 1.2,
+        "consensus": 0.5,
+        "previous": -1.3,
+        "date": "2026-06-19"
+      },
+      {
+        "dateUtc": "2026-07-24T06:00:00Z",
+        "periodDateUtc": "2026-06-01T00:00:00Z",
+        "actual": 1.0,
+        "consensus": -0.3,
+        "previous": 1.2,
+        "date": "2026-07-24"
+      },
+      {
+        "dateUtc": "2026-08-21T06:00:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": -0.5,
+        "consensus": -0.5,
+        "previous": 1.0,
+        "date": "2026-08-21"
+      },
+      {
+        "dateUtc": "2026-09-18T06:00:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 0.5,
+        "consensus": -0.2,
+        "previous": -0.5,
+        "date": "2026-09-18"
+      },
+      {
+        "dateUtc": "2026-10-23T06:00:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": -0.4,
+        "consensus": -0.1,
+        "previous": 0.5,
+        "date": "2026-10-23"
+      },
+      {
+        "dateUtc": "2026-11-20T07:00:00Z",
+        "periodDateUtc": "2026-10-01T00:00:00Z",
+        "actual": 0.7,
+        "consensus": 0.0,
+        "previous": -0.4,
+        "date": "2026-11-20"
+      },
+      {
+        "dateUtc": "2026-12-18T07:00:00Z",
+        "periodDateUtc": "2026-11-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": -0.3,
+        "previous": 0.7,
+        "date": "2026-12-18"
+      }
+    ],
+    "fd5a3b53-db1c-4ec4-8393-ff91ca73a272": [
+      {
+        "dateUtc": "2026-01-22T15:00:05Z",
+        "periodDateUtc": "2025-11-01T00:00:00Z",
+        "actual": 2.8,
+        "consensus": 2.8,
+        "previous": 2.7,
+        "date": "2026-01-22"
+      },
+      {
+        "dateUtc": "2026-02-20T13:30:00Z",
+        "periodDateUtc": "2025-12-01T00:00:00Z",
+        "actual": 3.0,
+        "consensus": 2.9,
+        "previous": 2.8,
+        "date": "2026-02-20"
+      },
+      {
+        "dateUtc": "2026-03-13T12:30:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 3.1,
+        "consensus": 3.1,
+        "previous": 3.0,
+        "date": "2026-03-13"
+      },
+      {
+        "dateUtc": "2026-04-09T12:30:00Z",
+        "periodDateUtc": "2026-02-01T00:00:00Z",
+        "actual": 3.0,
+        "consensus": 3.0,
+        "previous": 3.1,
+        "date": "2026-04-09"
+      },
+      {
+        "dateUtc": "2026-04-30T12:30:00Z",
+        "periodDateUtc": "2026-03-01T00:00:00Z",
+        "actual": 3.2,
+        "consensus": 3.2,
+        "previous": 3.0,
+        "date": "2026-04-30"
+      },
+      {
+        "dateUtc": "2026-05-28T12:30:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.3,
+        "previous": 3.2,
+        "date": "2026-05-28"
+      },
+      {
+        "dateUtc": "2026-06-25T12:30:00Z",
+        "periodDateUtc": "2026-05-01T00:00:00Z",
+        "actual": 3.4,
+        "consensus": 3.4,
+        "previous": 3.3,
+        "date": "2026-06-25"
+      },
+      {
+        "dateUtc": "2026-07-30T12:30:00Z",
+        "periodDateUtc": "2026-06-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.3,
+        "previous": 3.4,
+        "date": "2026-07-30"
+      },
+      {
+        "dateUtc": "2026-08-26T12:30:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.3,
+        "previous": 3.3,
+        "date": "2026-08-26"
+      },
+      {
+        "dateUtc": "2026-09-30T12:30:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 3.0,
+        "consensus": 3.3,
+        "previous": 3.3,
+        "date": "2026-09-30"
+      },
+      {
+        "dateUtc": "2026-10-29T12:30:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": 3.1,
+        "consensus": 3.1,
+        "previous": 3.0,
+        "date": "2026-10-29"
+      },
+      {
+        "dateUtc": "2026-11-25T13:30:00Z",
+        "periodDateUtc": "2026-10-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.2,
+        "previous": 3.1,
+        "date": "2026-11-25"
+      }
+    ],
+    "c8e75081-4d7e-4ca3-b29b-968f71a5d480": [
+      {
+        "dateUtc": "2025-06-30T06:00:00Z",
+        "periodDateUtc": "2025-01-01T00:00:00Z",
+        "actual": 1.3,
+        "consensus": 1.3,
+        "previous": 1.3,
+        "date": "2025-06-30"
+      },
+      {
+        "dateUtc": "2025-08-14T06:00:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 1.2,
+        "consensus": 1.0,
+        "previous": 1.3,
+        "date": "2025-08-14"
+      },
+      {
+        "dateUtc": "2025-09-30T06:00:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 1.4,
+        "consensus": 1.2,
+        "previous": 1.2,
+        "date": "2025-09-30"
+      },
+      {
+        "dateUtc": "2025-11-13T07:00:00Z",
+        "periodDateUtc": "2025-07-01T00:00:00Z",
+        "actual": 1.3,
+        "consensus": 1.4,
+        "previous": 1.4,
+        "date": "2025-11-13"
+      },
+      {
+        "dateUtc": "2025-12-22T07:00:00Z",
+        "periodDateUtc": "2025-07-01T00:00:00Z",
+        "actual": 1.3,
+        "consensus": 1.3,
+        "previous": 1.3,
+        "date": "2025-12-22"
+      },
+      {
+        "dateUtc": "2026-02-12T07:00:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 1.0,
+        "consensus": 1.2,
+        "previous": 1.3,
+        "date": "2026-02-12"
+      },
+      {
+        "dateUtc": "2026-03-31T06:00:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 1.0,
+        "consensus": 1.0,
+        "previous": 1.0,
+        "date": "2026-03-31"
+      },
+      {
+        "dateUtc": "2026-05-14T06:00:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 1.1,
+        "consensus": 0.8,
+        "previous": 1.0,
+        "date": "2026-05-14"
+      },
+      {
+        "dateUtc": "2026-06-30T06:00:00Z",
+        "periodDateUtc": "2025-01-01T00:00:00Z",
+        "actual": 0.9,
+        "consensus": 1.1,
+        "previous": 1.1,
+        "date": "2026-06-30"
+      },
+      {
+        "dateUtc": "2026-08-13T06:00:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 1.2,
+        "consensus": 1.1,
+        "previous": 0.9,
+        "date": "2026-08-13"
+      },
+      {
+        "dateUtc": "2026-09-30T06:00:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 1.4,
+        "consensus": 1.2,
+        "previous": 1.2,
+        "date": "2026-09-30"
+      },
+      {
+        "dateUtc": "2026-11-12T07:00:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 1.9,
+        "consensus": 1.9,
+        "previous": 1.4,
+        "date": "2026-11-12"
+      }
+    ],
+    "44cc0a73-7d9a-45aa-a947-2b71882bffc5": [
+      {
+        "dateUtc": "2026-09-09T12:15:00Z",
+        "periodDateUtc": "2026-08-15T00:00:00Z",
+        "actual": 12.0,
+        "consensus": null,
+        "previous": 11.75,
+        "date": "2026-09-09"
+      },
+      {
+        "dateUtc": "2026-09-15T12:15:00Z",
+        "periodDateUtc": "2026-08-22T00:00:00Z",
+        "actual": 16.25,
+        "consensus": null,
+        "previous": 12.0,
+        "date": "2026-09-15"
+      },
+      {
+        "dateUtc": "2026-09-22T12:15:00Z",
+        "periodDateUtc": "2026-08-29T00:00:00Z",
+        "actual": 20.0,
+        "consensus": null,
+        "previous": 16.25,
+        "date": "2026-09-22"
+      },
+      {
+        "dateUtc": "2026-10-06T12:15:00Z",
+        "periodDateUtc": "2026-09-12T00:00:00Z",
+        "actual": 23.75,
+        "consensus": null,
+        "previous": 20.0,
+        "date": "2026-10-06"
+      },
+      {
+        "dateUtc": "2026-10-13T12:15:00Z",
+        "periodDateUtc": "2026-09-19T00:00:00Z",
+        "actual": 24.75,
+        "consensus": null,
+        "previous": 23.75,
+        "date": "2026-10-13"
+      },
+      {
+        "dateUtc": "2026-10-20T12:15:00Z",
+        "periodDateUtc": "2026-09-26T00:00:00Z",
+        "actual": 18.5,
+        "consensus": null,
+        "previous": 24.75,
+        "date": "2026-10-20"
+      },
+      {
+        "dateUtc": "2026-10-27T12:15:00Z",
+        "periodDateUtc": "2026-10-03T00:00:00Z",
+        "actual": 16.8,
+        "consensus": null,
+        "previous": 18.5,
+        "date": "2026-10-27"
+      },
+      {
+        "dateUtc": "2026-11-10T13:15:00Z",
+        "periodDateUtc": "2026-10-17T00:00:00Z",
+        "actual": 19.75,
+        "consensus": null,
+        "previous": 16.8,
+        "date": "2026-11-10"
+      },
+      {
+        "dateUtc": "2026-11-17T13:15:00Z",
+        "periodDateUtc": "2026-10-24T00:00:00Z",
+        "actual": 23.75,
+        "consensus": null,
+        "previous": 19.75,
+        "date": "2026-11-17"
+      },
+      {
+        "dateUtc": "2026-11-24T13:15:00Z",
+        "periodDateUtc": "2026-10-31T00:00:00Z",
+        "actual": 21.0,
+        "consensus": null,
+        "previous": 23.75,
+        "date": "2026-11-24"
+      },
+      {
+        "dateUtc": "2026-12-08T13:15:00Z",
+        "periodDateUtc": "2026-11-14T00:00:00Z",
+        "actual": 9.0,
+        "consensus": null,
+        "previous": 21.0,
+        "date": "2026-12-08"
+      },
+      {
+        "dateUtc": "2026-12-15T13:15:00Z",
+        "periodDateUtc": "2026-11-21T00:00:00Z",
+        "actual": 1.25,
+        "consensus": null,
+        "previous": 9.0,
+        "date": "2026-12-15"
+      }
+    ],
+    "555f4f73-4d16-4817-b068-7a2f70e3fbc8": [
+      {
+        "dateUtc": "2026-07-17T14:00:00Z",
+        "periodDateUtc": "2026-07-05T00:00:00Z",
+        "actual": 54.0,
+        "consensus": null,
+        "previous": 50.7,
+        "date": "2026-07-17"
+      },
+      {
+        "dateUtc": "2026-07-31T14:00:00Z",
+        "periodDateUtc": "2026-07-05T00:00:00Z",
+        "actual": 55.4,
+        "consensus": 54.0,
+        "previous": 54.0,
+        "date": "2026-07-31"
+      },
+      {
+        "dateUtc": "2026-08-14T14:00:00Z",
+        "periodDateUtc": "2026-08-05T00:00:00Z",
+        "actual": 50.6,
+        "consensus": null,
+        "previous": 55.4,
+        "date": "2026-08-14"
+      },
+      {
+        "dateUtc": "2026-08-28T14:00:00Z",
+        "periodDateUtc": "2026-08-06T00:00:00Z",
+        "actual": 51.5,
+        "consensus": 50.6,
+        "previous": 50.6,
+        "date": "2026-08-28"
+      },
+      {
+        "dateUtc": "2026-09-11T14:00:00Z",
+        "periodDateUtc": "2026-09-06T00:00:00Z",
+        "actual": 45.8,
+        "consensus": null,
+        "previous": 51.5,
+        "date": "2026-09-11"
+      },
+      {
+        "dateUtc": "2026-09-25T14:00:00Z",
+        "periodDateUtc": "2026-09-06T00:00:00Z",
+        "actual": 46.3,
+        "consensus": null,
+        "previous": 45.8,
+        "date": "2026-09-25"
+      },
+      {
+        "dateUtc": "2026-10-09T14:00:00Z",
+        "periodDateUtc": "2026-10-06T00:00:00Z",
+        "actual": 47.3,
+        "consensus": null,
+        "previous": 46.3,
+        "date": "2026-10-09"
+      },
+      {
+        "dateUtc": "2026-10-23T14:00:00Z",
+        "periodDateUtc": "2026-10-06T00:00:00Z",
+        "actual": 48.8,
+        "consensus": null,
+        "previous": 47.3,
+        "date": "2026-10-23"
+      },
+      {
+        "dateUtc": "2026-11-06T15:00:00Z",
+        "periodDateUtc": "2026-11-06T00:00:00Z",
+        "actual": 50.9,
+        "consensus": null,
+        "previous": 48.8,
+        "date": "2026-11-06"
+      },
+      {
+        "dateUtc": "2026-11-20T15:00:00Z",
+        "periodDateUtc": "2026-11-06T00:00:00Z",
+        "actual": 52.9,
+        "consensus": 50.9,
+        "previous": 50.9,
+        "date": "2026-11-20"
+      },
+      {
+        "dateUtc": "2026-12-04T15:00:00Z",
+        "periodDateUtc": "2026-12-06T00:00:00Z",
+        "actual": 58.8,
+        "consensus": null,
+        "previous": 52.9,
+        "date": "2026-12-04"
+      },
+      {
+        "dateUtc": "2026-12-18T15:00:00Z",
+        "periodDateUtc": "2026-12-06T00:00:00Z",
+        "actual": 58.7,
+        "consensus": 58.8,
+        "previous": 58.8,
+        "date": "2026-12-18"
+      }
+    ],
+    "94b5a38c-5bf5-4f48-b286-1773b8dbeac5": [
+      {
+        "dateUtc": "2026-09-29T18:00:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-09-29"
+      },
+      {
+        "dateUtc": "2026-10-01T19:30:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-10-01"
+      },
+      {
+        "dateUtc": "2026-10-06T13:05:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-10-06"
+      },
+      {
+        "dateUtc": "2026-10-13T18:00:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-10-13"
+      },
+      {
+        "dateUtc": "2026-11-06T09:30:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-11-06"
+      },
+      {
+        "dateUtc": "2026-11-12T23:30:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-11-12"
+      },
+      {
+        "dateUtc": "2026-11-16T14:05:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-11-16"
+      },
+      {
+        "dateUtc": "2026-11-17T19:25:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-11-17"
+      },
+      {
+        "dateUtc": "2026-11-18T19:30:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-11-18"
+      },
+      {
+        "dateUtc": "2026-11-23T21:00:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-11-23"
+      },
+      {
+        "dateUtc": "2026-12-15T18:15:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-12-15"
+      },
+      {
+        "dateUtc": "2026-12-18T13:30:00Z",
+        "periodDateUtc": null,
+        "actual": null,
+        "consensus": null,
+        "previous": null,
+        "date": "2026-12-18"
+      }
+    ],
+    "9c689bbf-af2a-4f65-81a8-c5f5e2b78d70": [
+      {
+        "dateUtc": "2026-10-01T12:30:00Z",
+        "periodDateUtc": "2026-09-25T00:00:00Z",
+        "actual": 197.0,
+        "consensus": 200.0,
+        "previous": 197.0,
+        "date": "2026-10-01"
+      },
+      {
+        "dateUtc": "2026-10-08T12:30:00Z",
+        "periodDateUtc": "2026-10-02T00:00:00Z",
+        "actual": 197.0,
+        "consensus": 200.0,
+        "previous": 197.0,
+        "date": "2026-10-08"
+      },
+      {
+        "dateUtc": "2026-10-15T12:30:00Z",
+        "periodDateUtc": "2026-10-09T00:00:00Z",
+        "actual": 199.0,
+        "consensus": 200.0,
+        "previous": 197.0,
+        "date": "2026-10-15"
+      },
+      {
+        "dateUtc": "2026-10-22T12:30:00Z",
+        "periodDateUtc": "2026-10-16T00:00:00Z",
+        "actual": 194.0,
+        "consensus": 200.0,
+        "previous": 199.0,
+        "date": "2026-10-22"
+      },
+      {
+        "dateUtc": "2026-10-29T12:30:00Z",
+        "periodDateUtc": "2026-10-23T00:00:00Z",
+        "actual": 194.0,
+        "consensus": 199.0,
+        "previous": 194.0,
+        "date": "2026-10-29"
+      },
+      {
+        "dateUtc": "2026-11-05T13:30:00Z",
+        "periodDateUtc": "2026-10-30T00:00:00Z",
+        "actual": 189.0,
+        "consensus": 196.0,
+        "previous": 194.0,
+        "date": "2026-11-05"
+      },
+      {
+        "dateUtc": "2026-11-12T13:30:00Z",
+        "periodDateUtc": "2026-11-06T00:00:00Z",
+        "actual": 200.0,
+        "consensus": 195.0,
+        "previous": 189.0,
+        "date": "2026-11-12"
+      },
+      {
+        "dateUtc": "2026-11-19T13:30:00Z",
+        "periodDateUtc": "2026-11-13T00:00:00Z",
+        "actual": 203.0,
+        "consensus": 197.0,
+        "previous": 200.0,
+        "date": "2026-11-19"
+      },
+      {
+        "dateUtc": "2026-11-25T13:30:00Z",
+        "periodDateUtc": "2026-11-20T00:00:00Z",
+        "actual": 189.0,
+        "consensus": 200.0,
+        "previous": 203.0,
+        "date": "2026-11-25"
+      },
+      {
+        "dateUtc": "2026-12-03T13:30:00Z",
+        "periodDateUtc": "2026-11-27T00:00:00Z",
+        "actual": 181.0,
+        "consensus": 195.0,
+        "previous": 189.0,
+        "date": "2026-12-03"
+      },
+      {
+        "dateUtc": "2026-12-10T13:30:00Z",
+        "periodDateUtc": "2026-12-04T00:00:00Z",
+        "actual": 193.0,
+        "consensus": 191.0,
+        "previous": 181.0,
+        "date": "2026-12-10"
+      },
+      {
+        "dateUtc": "2026-12-17T13:30:00Z",
+        "periodDateUtc": "2026-12-11T00:00:00Z",
+        "actual": 181.0,
+        "consensus": 194.0,
+        "previous": 193.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "608ffc81-99e8-4b1c-b673-633100761034": [
+      {
+        "dateUtc": "2026-07-17T14:00:00Z",
+        "periodDateUtc": "2026-07-04T00:00:00Z",
+        "actual": 54.4,
+        "consensus": 51.0,
+        "previous": 49.5,
+        "date": "2026-07-17"
+      },
+      {
+        "dateUtc": "2026-07-31T14:00:00Z",
+        "periodDateUtc": "2026-07-04T00:00:00Z",
+        "actual": 55.2,
+        "consensus": 54.0,
+        "previous": 54.4,
+        "date": "2026-07-31"
+      },
+      {
+        "dateUtc": "2026-08-14T14:00:00Z",
+        "periodDateUtc": "2026-08-04T00:00:00Z",
+        "actual": 51.0,
+        "consensus": 54.5,
+        "previous": 55.2,
+        "date": "2026-08-14"
+      },
+      {
+        "dateUtc": "2026-08-28T14:00:00Z",
+        "periodDateUtc": "2026-08-04T00:00:00Z",
+        "actual": 51.7,
+        "consensus": 51.0,
+        "previous": 51.0,
+        "date": "2026-08-28"
+      },
+      {
+        "dateUtc": "2026-09-11T14:00:00Z",
+        "periodDateUtc": "2026-09-04T00:00:00Z",
+        "actual": 47.8,
+        "consensus": 51.0,
+        "previous": 51.7,
+        "date": "2026-09-11"
+      },
+      {
+        "dateUtc": "2026-09-25T14:00:00Z",
+        "periodDateUtc": "2026-09-04T00:00:00Z",
+        "actual": 48.1,
+        "consensus": 47.6,
+        "previous": 47.8,
+        "date": "2026-09-25"
+      },
+      {
+        "dateUtc": "2026-10-09T14:00:00Z",
+        "periodDateUtc": "2026-10-04T00:00:00Z",
+        "actual": 46.3,
+        "consensus": 47.6,
+        "previous": 48.1,
+        "date": "2026-10-09"
+      },
+      {
+        "dateUtc": "2026-10-23T14:00:00Z",
+        "periodDateUtc": "2026-10-04T00:00:00Z",
+        "actual": 48.0,
+        "consensus": 46.3,
+        "previous": 46.3,
+        "date": "2026-10-23"
+      },
+      {
+        "dateUtc": "2026-11-06T15:00:00Z",
+        "periodDateUtc": "2026-11-04T00:00:00Z",
+        "actual": 51.0,
+        "consensus": 48.0,
+        "previous": 48.0,
+        "date": "2026-11-06"
+      },
+      {
+        "dateUtc": "2026-11-20T15:00:00Z",
+        "periodDateUtc": "2026-11-04T00:00:00Z",
+        "actual": 51.5,
+        "consensus": 51.5,
+        "previous": 51.0,
+        "date": "2026-11-20"
+      },
+      {
+        "dateUtc": "2026-12-04T15:00:00Z",
+        "periodDateUtc": "2026-12-05T00:00:00Z",
+        "actual": 55.7,
+        "consensus": 53.0,
+        "previous": 51.5,
+        "date": "2026-12-04"
+      },
+      {
+        "dateUtc": "2026-12-18T15:00:00Z",
+        "periodDateUtc": "2026-12-05T00:00:00Z",
+        "actual": 56.4,
+        "consensus": 55.8,
+        "previous": 55.7,
+        "date": "2026-12-18"
+      }
+    ],
+    "194c5bef-886a-48a1-aa8e-5ff4067c27ac": [
+      {
+        "dateUtc": "2026-07-17T14:00:00Z",
+        "periodDateUtc": "2026-07-02T00:00:00Z",
+        "actual": 4.2,
+        "consensus": null,
+        "previous": 4.6,
+        "date": "2026-07-17"
+      },
+      {
+        "dateUtc": "2026-07-31T14:00:00Z",
+        "periodDateUtc": "2026-07-02T00:00:00Z",
+        "actual": 4.2,
+        "consensus": 4.2,
+        "previous": 4.2,
+        "date": "2026-07-31"
+      },
+      {
+        "dateUtc": "2026-08-14T14:00:00Z",
+        "periodDateUtc": "2026-08-03T00:00:00Z",
+        "actual": 4.3,
+        "consensus": null,
+        "previous": 4.2,
+        "date": "2026-08-14"
+      },
+      {
+        "dateUtc": "2026-08-28T14:00:00Z",
+        "periodDateUtc": "2026-08-03T00:00:00Z",
+        "actual": 4.0,
+        "consensus": 4.3,
+        "previous": 4.3,
+        "date": "2026-08-28"
+      },
+      {
+        "dateUtc": "2026-09-11T14:00:00Z",
+        "periodDateUtc": "2026-09-03T00:00:00Z",
+        "actual": 4.6,
+        "consensus": null,
+        "previous": 4.0,
+        "date": "2026-09-11"
+      },
+      {
+        "dateUtc": "2026-09-25T14:00:00Z",
+        "periodDateUtc": "2026-09-03T00:00:00Z",
+        "actual": 4.6,
+        "consensus": 4.6,
+        "previous": 4.6,
+        "date": "2026-09-25"
+      },
+      {
+        "dateUtc": "2026-10-09T14:00:00Z",
+        "periodDateUtc": "2026-10-03T00:00:00Z",
+        "actual": 4.7,
+        "consensus": null,
+        "previous": 4.6,
+        "date": "2026-10-09"
+      },
+      {
+        "dateUtc": "2026-10-23T14:00:00Z",
+        "periodDateUtc": "2026-10-03T00:00:00Z",
+        "actual": 4.7,
+        "consensus": 4.7,
+        "previous": 4.7,
+        "date": "2026-10-23"
+      },
+      {
+        "dateUtc": "2026-11-06T15:00:00Z",
+        "periodDateUtc": "2026-11-03T00:00:00Z",
+        "actual": 4.3,
+        "consensus": null,
+        "previous": 4.7,
+        "date": "2026-11-06"
+      },
+      {
+        "dateUtc": "2026-11-20T15:00:00Z",
+        "periodDateUtc": "2026-11-03T00:00:00Z",
+        "actual": 3.7,
+        "consensus": 4.3,
+        "previous": 4.3,
+        "date": "2026-11-20"
+      },
+      {
+        "dateUtc": "2026-12-04T15:00:00Z",
+        "periodDateUtc": "2026-12-03T00:00:00Z",
+        "actual": 3.5,
+        "consensus": null,
+        "previous": 3.7,
+        "date": "2026-12-04"
+      },
+      {
+        "dateUtc": "2026-12-18T15:00:00Z",
+        "periodDateUtc": "2026-12-03T00:00:00Z",
+        "actual": 3.5,
+        "consensus": 3.5,
+        "previous": 3.5,
+        "date": "2026-12-18"
+      }
+    ],
+    "375f089e-b51b-4c95-9217-188bb36803f3": [
+      {
+        "dateUtc": "2026-07-17T14:00:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": null,
+        "previous": 3.3,
+        "date": "2026-07-17"
+      },
+      {
+        "dateUtc": "2026-07-31T14:00:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.3,
+        "previous": 3.3,
+        "date": "2026-07-31"
+      },
+      {
+        "dateUtc": "2026-08-14T14:00:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": null,
+        "previous": 3.3,
+        "date": "2026-08-14"
+      },
+      {
+        "dateUtc": "2026-08-28T14:00:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.3,
+        "previous": 3.3,
+        "date": "2026-08-28"
+      },
+      {
+        "dateUtc": "2026-09-11T14:00:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": 3.4,
+        "consensus": null,
+        "previous": 3.3,
+        "date": "2026-09-11"
+      },
+      {
+        "dateUtc": "2026-09-25T14:00:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": 3.4,
+        "consensus": 3.4,
+        "previous": 3.4,
+        "date": "2026-09-25"
+      },
+      {
+        "dateUtc": "2026-10-09T14:00:00Z",
+        "periodDateUtc": "2026-10-01T00:00:00Z",
+        "actual": 3.5,
+        "consensus": null,
+        "previous": 3.4,
+        "date": "2026-10-09"
+      },
+      {
+        "dateUtc": "2026-10-23T14:00:00Z",
+        "periodDateUtc": "2026-10-02T00:00:00Z",
+        "actual": 3.5,
+        "consensus": 3.5,
+        "previous": 3.5,
+        "date": "2026-10-23"
+      },
+      {
+        "dateUtc": "2026-11-06T15:00:00Z",
+        "periodDateUtc": "2026-11-02T00:00:00Z",
+        "actual": 3.4,
+        "consensus": null,
+        "previous": 3.5,
+        "date": "2026-11-06"
+      },
+      {
+        "dateUtc": "2026-11-20T15:00:00Z",
+        "periodDateUtc": "2026-11-02T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.4,
+        "previous": 3.4,
+        "date": "2026-11-20"
+      },
+      {
+        "dateUtc": "2026-12-04T15:00:00Z",
+        "periodDateUtc": "2026-12-02T00:00:00Z",
+        "actual": 3.2,
+        "consensus": null,
+        "previous": 3.3,
+        "date": "2026-12-04"
+      },
+      {
+        "dateUtc": "2026-12-18T15:00:00Z",
+        "periodDateUtc": "2026-12-02T00:00:00Z",
+        "actual": 3.2,
+        "consensus": 3.2,
+        "previous": 3.2,
+        "date": "2026-12-18"
+      }
+    ],
+    "d2eb3078-b22d-4419-aa26-4710268bcdac": [
+      {
+        "dateUtc": "2026-01-22T13:30:00Z",
+        "periodDateUtc": "2025-07-01T00:00:00Z",
+        "actual": 2.9,
+        "consensus": 2.9,
+        "previous": 2.9,
+        "date": "2026-01-22"
+      },
+      {
+        "dateUtc": "2026-02-20T13:30:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 2.7,
+        "consensus": 2.6,
+        "previous": 2.9,
+        "date": "2026-02-20"
+      },
+      {
+        "dateUtc": "2026-03-13T12:30:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 2.7,
+        "consensus": 2.7,
+        "previous": 2.7,
+        "date": "2026-03-13"
+      },
+      {
+        "dateUtc": "2026-04-09T12:30:00Z",
+        "periodDateUtc": "2025-10-01T00:00:00Z",
+        "actual": 2.7,
+        "consensus": 2.7,
+        "previous": 2.7,
+        "date": "2026-04-09"
+      },
+      {
+        "dateUtc": "2026-04-30T12:30:00Z",
+        "periodDateUtc": "2025-01-01T00:00:00Z",
+        "actual": 4.3,
+        "consensus": 4.1,
+        "previous": 2.7,
+        "date": "2026-04-30"
+      },
+      {
+        "dateUtc": "2026-05-28T12:30:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 4.4,
+        "consensus": 4.3,
+        "previous": 4.3,
+        "date": "2026-05-28"
+      },
+      {
+        "dateUtc": "2026-06-25T12:30:00Z",
+        "periodDateUtc": "2025-01-01T00:00:00Z",
+        "actual": 4.4,
+        "consensus": 4.4,
+        "previous": 4.4,
+        "date": "2026-06-25"
+      },
+      {
+        "dateUtc": "2026-07-30T12:30:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 3.4,
+        "consensus": 3.5,
+        "previous": 4.4,
+        "date": "2026-07-30"
+      },
+      {
+        "dateUtc": "2026-08-26T12:30:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 3.6,
+        "consensus": 3.4,
+        "previous": 3.4,
+        "date": "2026-08-26"
+      },
+      {
+        "dateUtc": "2026-09-30T12:30:00Z",
+        "periodDateUtc": "2025-04-01T00:00:00Z",
+        "actual": 3.3,
+        "consensus": 3.6,
+        "previous": 3.6,
+        "date": "2026-09-30"
+      },
+      {
+        "dateUtc": "2026-10-29T12:30:00Z",
+        "periodDateUtc": "2025-07-01T00:00:00Z",
+        "actual": 2.5,
+        "consensus": 2.4,
+        "previous": 3.3,
+        "date": "2026-10-29"
+      },
+      {
+        "dateUtc": "2026-11-25T13:30:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 2.5,
+        "consensus": 2.5,
+        "previous": 2.5,
+        "date": "2026-11-25"
+      }
+    ],
+    "f1507617-7378-4df3-88f1-c35ae395018a": [
+      {
+        "dateUtc": "2026-01-26T13:30:00Z",
+        "periodDateUtc": "2025-11-01T00:00:00Z",
+        "actual": 5.3,
+        "consensus": 0.5,
+        "previous": -2.2,
+        "date": "2026-01-26"
+      },
+      {
+        "dateUtc": "2026-02-18T13:30:00Z",
+        "periodDateUtc": "2025-12-01T00:00:00Z",
+        "actual": -1.4,
+        "consensus": -2.0,
+        "previous": 5.3,
+        "date": "2026-02-18"
+      },
+      {
+        "dateUtc": "2026-03-13T12:30:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 0.0,
+        "consensus": 1.2,
+        "previous": -1.4,
+        "date": "2026-03-13"
+      },
+      {
+        "dateUtc": "2026-04-07T12:30:00Z",
+        "periodDateUtc": "2026-02-01T00:00:00Z",
+        "actual": -1.4,
+        "consensus": -0.5,
+        "previous": 0.0,
+        "date": "2026-04-07"
+      },
+      {
+        "dateUtc": "2026-04-29T12:30:00Z",
+        "periodDateUtc": "2026-03-01T00:00:00Z",
+        "actual": 0.8,
+        "consensus": 0.5,
+        "previous": -1.4,
+        "date": "2026-04-29"
+      },
+      {
+        "dateUtc": "2026-05-28T12:30:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 7.9,
+        "consensus": 3.5,
+        "previous": 0.8,
+        "date": "2026-05-28"
+      },
+      {
+        "dateUtc": "2026-06-25T12:30:00Z",
+        "periodDateUtc": "2026-05-01T00:00:00Z",
+        "actual": -4.5,
+        "consensus": -4.5,
+        "previous": 7.9,
+        "date": "2026-06-25"
+      },
+      {
+        "dateUtc": "2026-07-27T12:30:00Z",
+        "periodDateUtc": "2026-06-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": 1.6,
+        "previous": -4.5,
+        "date": "2026-07-27"
+      },
+      {
+        "dateUtc": "2026-08-26T12:30:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 1.1,
+        "consensus": 0.7,
+        "previous": 0.3,
+        "date": "2026-08-26"
+      },
+      {
+        "dateUtc": "2026-09-25T12:30:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 0.0,
+        "consensus": -0.4,
+        "previous": 1.1,
+        "date": "2026-09-25"
+      },
+      {
+        "dateUtc": "2026-10-27T12:30:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": 1.8,
+        "consensus": 0.6,
+        "previous": 0.0,
+        "date": "2026-10-27"
+      },
+      {
+        "dateUtc": "2026-11-25T13:30:00Z",
+        "periodDateUtc": "2026-10-01T00:00:00Z",
+        "actual": 0.2,
+        "consensus": 0.4,
+        "previous": 1.8,
+        "date": "2026-11-25"
+      }
+    ],
+    "0d872a32-e842-4d0c-8cac-61da3e5c2366": [
+      {
+        "dateUtc": "2026-01-26T13:30:00Z",
+        "periodDateUtc": "2025-11-01T00:00:00Z",
+        "actual": 6.6,
+        "consensus": null,
+        "previous": -1.5,
+        "date": "2026-01-26"
+      },
+      {
+        "dateUtc": "2026-02-18T13:30:00Z",
+        "periodDateUtc": "2025-12-01T00:00:00Z",
+        "actual": -2.5,
+        "consensus": null,
+        "previous": 6.6,
+        "date": "2026-02-18"
+      },
+      {
+        "dateUtc": "2026-03-13T12:30:00Z",
+        "periodDateUtc": "2026-01-01T00:00:00Z",
+        "actual": 0.5,
+        "consensus": null,
+        "previous": -2.5,
+        "date": "2026-03-13"
+      },
+      {
+        "dateUtc": "2026-04-07T12:30:00Z",
+        "periodDateUtc": "2026-02-01T00:00:00Z",
+        "actual": -1.2,
+        "consensus": null,
+        "previous": 0.5,
+        "date": "2026-04-07"
+      },
+      {
+        "dateUtc": "2026-04-29T12:30:00Z",
+        "periodDateUtc": "2026-03-01T00:00:00Z",
+        "actual": -0.3,
+        "consensus": null,
+        "previous": -1.2,
+        "date": "2026-04-29"
+      },
+      {
+        "dateUtc": "2026-05-28T12:30:00Z",
+        "periodDateUtc": "2026-04-01T00:00:00Z",
+        "actual": 8.1,
+        "consensus": null,
+        "previous": -0.3,
+        "date": "2026-05-28"
+      },
+      {
+        "dateUtc": "2026-06-25T12:30:00Z",
+        "periodDateUtc": "2026-05-01T00:00:00Z",
+        "actual": -4.6,
+        "consensus": null,
+        "previous": 8.1,
+        "date": "2026-06-25"
+      },
+      {
+        "dateUtc": "2026-07-27T12:30:00Z",
+        "periodDateUtc": "2026-06-01T00:00:00Z",
+        "actual": 0.3,
+        "consensus": null,
+        "previous": -4.6,
+        "date": "2026-07-27"
+      },
+      {
+        "dateUtc": "2026-08-26T12:30:00Z",
+        "periodDateUtc": "2026-07-01T00:00:00Z",
+        "actual": 1.3,
+        "consensus": null,
+        "previous": 0.3,
+        "date": "2026-08-26"
+      },
+      {
+        "dateUtc": "2026-09-25T12:30:00Z",
+        "periodDateUtc": "2026-08-01T00:00:00Z",
+        "actual": 0.1,
+        "consensus": null,
+        "previous": 1.3,
+        "date": "2026-09-25"
+      },
+      {
+        "dateUtc": "2026-10-27T12:30:00Z",
+        "periodDateUtc": "2026-09-01T00:00:00Z",
+        "actual": 2.2,
+        "consensus": null,
+        "previous": 0.1,
+        "date": "2026-10-27"
+      },
+      {
+        "dateUtc": "2026-11-25T13:30:00Z",
+        "periodDateUtc": "2026-10-01T00:00:00Z",
+        "actual": 0.4,
+        "consensus": null,
+        "previous": 2.2,
+        "date": "2026-11-25"
+      }
+    ]
+  },
+  "history_meta": {
+    "5d9ff5c8-1e0e-44b8-8d06-4ac39d217bf3": {
+      "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "HIGH"
+    },
+    "fd5a3b53-db1c-4ec4-8393-ff91ca73a272": {
+      "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "HIGH"
+    },
+    "9f9b4613-21ff-4cb7-8170-d3f59d2b2fe2": {
+      "event": "Retail Sales (MoM)",
+      "currency": "GBP",
+      "unit": "%",
+      "impact": "HIGH"
+    },
+    "cafae3e0-3d9a-43f4-876c-ec7490465d3e": {
+      "event": "Gross Domestic Product (QoQ)",
+      "currency": "GBP",
+      "unit": "%",
+      "impact": "HIGH"
+    },
+    "c8e75081-4d7e-4ca3-b29b-968f71a5d480": {
+      "event": "Gross Domestic Product (YoY)",
+      "currency": "GBP",
+      "unit": "%",
+      "impact": "HIGH"
+    },
+    "44cc0a73-7d9a-45aa-a947-2b71882bffc5": {
+      "event": "ADP Employment Change 4-week average",
+      "currency": "USD",
+      "unit": null,
+      "impact": "MEDIUM"
+    },
+    "9c689bbf-af2a-4f65-81a8-c5f5e2b78d70": {
+      "event": "Initial Jobless Claims",
+      "currency": "USD",
+      "unit": null,
+      "impact": "MEDIUM"
+    },
+    "94b5a38c-5bf5-4f48-b286-1773b8dbeac5": {
+      "event": "Fed's Williams speech",
+      "currency": "USD",
+      "unit": null,
+      "impact": "MEDIUM"
+    },
+    "555f4f73-4d16-4817-b068-7a2f70e3fbc8": {
+      "event": "Michigan Consumer Expectations Index",
+      "currency": "USD",
+      "unit": null,
+      "impact": "MEDIUM"
+    },
+    "608ffc81-99e8-4b1c-b673-633100761034": {
+      "event": "Michigan Consumer Sentiment Index",
+      "currency": "USD",
+      "unit": null,
+      "impact": "MEDIUM"
+    },
+    "194c5bef-886a-48a1-aa8e-5ff4067c27ac": {
+      "event": "UoM 1-year Consumer Inflation Expectations",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "MEDIUM"
+    },
+    "375f089e-b51b-4c95-9217-188bb36803f3": {
+      "event": "UoM 5-year Consumer Inflation Expectation",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "MEDIUM"
+    },
+    "d2eb3078-b22d-4419-aa26-4710268bcdac": {
+      "event": "Core Personal Consumption Expenditures (QoQ)",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "MEDIUM"
+    },
+    "f1507617-7378-4df3-88f1-c35ae395018a": {
+      "event": "Durable Goods Orders",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "MEDIUM"
+    },
+    "0d872a32-e842-4d0c-8cac-61da3e5c2366": {
+      "event": "Durable Goods Orders ex Defense",
+      "currency": "USD",
+      "unit": "%",
+      "impact": "MEDIUM"
+    }
+  }
+}
