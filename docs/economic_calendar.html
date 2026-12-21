@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Global Economic Calendar — 2026-12-20 to 2026-12-23 | PodorM</title>
+<title>Global Economic Calendar — 2026-12-21 to 2026-12-23 | PodorM</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
@@ -134,10 +134,10 @@
   <div class="section-head">
     <h2>Global Economic Calendar</h2>
     <div class="rule-fade"></div>
-    <span class="caption">2026-12-20 to 2026-12-23</span>
+    <span class="caption">2026-12-21 to 2026-12-23</span>
     <div class="snapshot-control">
       <label for="snapshotDate">View snapshot</label>
-      <select id="snapshotDate" aria-label="View calendar snapshot by date"><option value="2026-12-20">2026-12-20</option></select>
+      <select id="snapshotDate" aria-label="View calendar snapshot by date"><option value="2026-12-21">2026-12-21</option></select>
     </div>
   </div>
 </section>
@@ -163,7 +163,7 @@
 
       <div class="card elev-sm chart-card">
         <h3><img src="https://flagcdn.com/w20/us.png" srcset="https://flagcdn.com/w40/us.png 2x" width="24" height="18" alt="USD" class="flag-img"> Initial Jobless Claims</h3>
-        <div class="sub">Latest <strong>181.0</strong> · Dec 23 at 8:30 AM</div>
+        <div class="sub">Latest <strong>181.0</strong> · Next forecast <span class="forecast-pill">190.0</span> · Dec 23 at 8:30 AM</div>
         <canvas id="chart-2" width="420" height="200"></canvas>
       </div>
 
@@ -219,7 +219,7 @@
 
       <div class="card elev-sm chart-card">
         <h3><img src="https://flagcdn.com/w20/us.png" srcset="https://flagcdn.com/w40/us.png 2x" width="24" height="18" alt="USD" class="flag-img"> Durable Goods Orders</h3>
-        <div class="sub">Latest <strong>0.2%</strong> · Dec 23 at 8:30 AM</div>
+        <div class="sub">Latest <strong>0.2%</strong> · Next forecast <span class="forecast-pill">-0.5%</span> · Dec 23 at 8:30 AM</div>
         <canvas id="chart-9" width="420" height="200"></canvas>
       </div>
 
@@ -231,7 +231,7 @@
 
       <div class="card elev-sm chart-card">
         <h3><img src="https://flagcdn.com/w20/us.png" srcset="https://flagcdn.com/w40/us.png 2x" width="24" height="18" alt="USD" class="flag-img"> Durable Goods Orders ex Transportation</h3>
-        <div class="sub">Latest <strong>0.5%</strong> · Dec 23 at 8:30 AM</div>
+        <div class="sub">Latest <strong>0.5%</strong> · Next forecast <span class="forecast-pill">0.4%</span> · Dec 23 at 8:30 AM</div>
         <canvas id="chart-11" width="420" height="200"></canvas>
       </div>
 
@@ -344,7 +344,7 @@
             <td><img src="https://flagcdn.com/w20/eu.png" srcset="https://flagcdn.com/w40/eu.png 2x" width="20" height="15" alt="EUR" class="flag-img" style="margin-right:6px;"><span class="cur">EUR</span></td>
             <td><span class="importance importance-medium" aria-label="Medium importance">★★</span></td>
             <td class="event-name">Consumer Confidence</td>
-            <td style="font-family:var(--font-mono); font-weight:700;">—</td>
+            <td style="font-family:var(--font-mono); font-weight:700;">-16.1</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">-17.0</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">-16.9</td>
           </tr>
@@ -510,7 +510,7 @@
             <td><span class="importance importance-medium" aria-label="Medium importance">★★</span></td>
             <td class="event-name">Durable Goods Orders</td>
             <td style="font-family:var(--font-mono); font-weight:700;">—</td>
-            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">—</td>
+            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">-0.5%</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">0.2%</td>
           </tr>
 
@@ -534,7 +534,7 @@
             <td><span class="importance importance-medium" aria-label="Medium importance">★★</span></td>
             <td class="event-name">Durable Goods Orders ex Transportation</td>
             <td style="font-family:var(--font-mono); font-weight:700;">—</td>
-            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">—</td>
+            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">0.4%</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">0.5%</td>
           </tr>
 
@@ -570,7 +570,7 @@
             <td><span class="importance importance-medium" aria-label="Medium importance">★★</span></td>
             <td class="event-name">Initial Jobless Claims</td>
             <td style="font-family:var(--font-mono); font-weight:700;">—</td>
-            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">—</td>
+            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">190.0</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">181.0</td>
           </tr>
 
@@ -729,7 +729,7 @@
 
 <script>
 const snapshotSelect = document.getElementById('snapshotDate');
-const currentSnapshot = "2026-12-20";
+const currentSnapshot = "2026-12-21";
 const isArchivedSnapshot = /\/economic-calendar\/archive\/[^/]+\.html$/.test(window.location.pathname);
 const snapshotManifestURL = isArchivedSnapshot ? '../../data/economic-calendar/dates.json' : 'data/economic-calendar/dates.json';
 
@@ -791,7 +791,7 @@ function applyFilters(){
     g.style.display = vis ? '' : 'none';
   });
 }
-const chartData = [{"actuals": [12.0, 16.25, 20.0, 23.75, 24.75, 18.5, 16.8, 19.75, 23.75, 21.0, 9.0, 1.25], "forecast": null, "id": "chart-1", "labels": ["Aug 15", "Aug 22", "Aug 29", "Sep 12", "Sep 19", "Sep 26", "Oct 03", "Oct 17", "Oct 24", "Oct 31", "Nov 14", "Nov 21"], "latest_actual": 1.25, "unit": ""}, {"actuals": [197.0, 197.0, 199.0, 194.0, 194.0, 189.0, 200.0, 203.0, 189.0, 181.0, 193.0, 181.0], "forecast": null, "id": "chart-2", "labels": ["Sep 25", "Oct 02", "Oct 09", "Oct 16", "Oct 23", "Oct 30", "Nov 06", "Nov 13", "Nov 20", "Nov 27", "Dec 04", "Dec 11"], "latest_actual": 181.0, "unit": ""}, {"actuals": [0.2, 0.4, 0.4, 0.4, 0.3, 0.2, 0.3, 0.1, 0.2, 0.2, 0.3, 0.3], "forecast": 0.2, "id": "chart-3", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.3, "unit": "%"}, {"actuals": [2.8, 3.0, 3.1, 3.0, 3.2, 3.3, 3.4, 3.3, 3.3, 3.0, 3.1, 3.3], "forecast": 3.3, "id": "chart-4", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 3.3, "unit": "%"}, {"actuals": [2.9, 2.7, 2.7, 2.7, 4.3, 4.4, 4.4, 3.4, 3.6, 3.3, 2.5, 2.5], "forecast": 2.5, "id": "chart-5", "labels": ["Jul \u002725", "Oct \u002725", "Oct \u002725", "Oct \u002725", "Jan \u002725", "Jan \u002726", "Jan \u002725", "Apr \u002725", "Apr \u002726", "Apr \u002725", "Jul \u002725", "Jul \u002726"], "latest_actual": 2.5, "unit": "%"}, {"actuals": [3.7, 3.7, 3.8, 3.7, 3.6, 3.5, 3.6, 6.3, 6.4, 6.1, 2.2, 1.8], "forecast": null, "id": "chart-6", "labels": ["Jul 01", "Oct 01", "Oct 01", "Oct 01", "Jan 01", "Jan 01", "Jan 01", "Apr 01", "Apr 01", "Apr 01", "Jul 01", "Jul 01"], "latest_actual": 1.8, "unit": "%"}, {"actuals": [0.2, 0.4, 0.3, 0.4, 0.7, 0.4, 0.4, -0.1, 0.2, 0.3, 0.5, 0.3], "forecast": 0.0, "id": "chart-7", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.3, "unit": "%"}, {"actuals": [2.8, 2.9, 2.8, 2.8, 3.5, 3.8, 4.1, 3.7, 3.7, 3.4, 3.6, 3.8], "forecast": null, "id": "chart-8", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 3.8, "unit": "%"}, {"actuals": [5.3, -1.4, 0.0, -1.4, 0.8, 7.9, -4.5, 0.3, 1.1, 0.0, 1.8, 0.2], "forecast": null, "id": "chart-9", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.2, "unit": "%"}, {"actuals": [6.6, -2.5, 0.5, -1.2, -0.3, 8.1, -4.6, 0.3, 1.3, 0.1, 2.2, 0.4], "forecast": null, "id": "chart-10", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.4, "unit": "%"}, {"actuals": [0.5, 0.9, 0.4, 0.8, 0.9, 1.1, 1.3, 0.6, 0.4, 0.3, 0.5, 0.5], "forecast": null, "id": "chart-11", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.5, "unit": "%"}, {"actuals": [1.3, 1.2, 1.4, 1.3, 1.3, 1.0, 1.0, 1.1, 0.9, 1.2, 1.4, 1.9], "forecast": 1.9, "id": "chart-12", "labels": ["Jan \u002725", "Apr \u002725", "Apr \u002725", "Jul \u002725", "Jul \u002725", "Oct \u002725", "Oct \u002725", "Jan \u002726", "Jan \u002725", "Apr \u002726", "Apr \u002725", "Jul \u002726"], "latest_actual": 1.9, "unit": "%"}, {"actuals": [0.7, 0.3, 0.3, 0.1, 0.1, 0.1, 0.1, 0.6, 0.6, 0.4, 0.5, 0.7], "forecast": 0.7, "id": "chart-13", "labels": ["Jan \u002725", "Apr \u002725", "Apr \u002725", "Jul \u002725", "Jul \u002725", "Oct \u002725", "Oct \u002725", "Jan \u002726", "Jan \u002725", "Apr \u002726", "Apr \u002725", "Jul \u002726"], "latest_actual": 0.7, "unit": "%"}, {"actuals": [4.4, 1.4, 0.7, 0.5, 2.0, 1.6, 2.1, 1.5, 1.5, 2.2, 3.4, 4.3], "forecast": 4.3, "id": "chart-14", "labels": ["Jul 01", "Oct 01", "Oct 01", "Oct 01", "Jan 01", "Jan 01", "Jan 01", "Apr 01", "Apr 01", "Apr 01", "Jul 01", "Jul 01"], "latest_actual": 4.3, "unit": "%"}, {"actuals": [0.7, 0.6, 0.0, 0.6, 3.3, -1.1, 1.6, 0.9, 0.2, 1.6, 0.5, 1.2], "forecast": null, "id": "chart-15", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 1.2, "unit": "%"}];
+const chartData = [{"actuals": [12.0, 16.25, 20.0, 23.75, 24.75, 18.5, 16.8, 19.75, 23.75, 21.0, 9.0, 1.25], "forecast": null, "id": "chart-1", "labels": ["Aug 15", "Aug 22", "Aug 29", "Sep 12", "Sep 19", "Sep 26", "Oct 03", "Oct 17", "Oct 24", "Oct 31", "Nov 14", "Nov 21"], "latest_actual": 1.25, "unit": ""}, {"actuals": [197.0, 197.0, 199.0, 194.0, 194.0, 189.0, 200.0, 203.0, 189.0, 181.0, 193.0, 181.0], "forecast": 190.0, "id": "chart-2", "labels": ["Sep 25", "Oct 02", "Oct 09", "Oct 16", "Oct 23", "Oct 30", "Nov 06", "Nov 13", "Nov 20", "Nov 27", "Dec 04", "Dec 11"], "latest_actual": 181.0, "unit": ""}, {"actuals": [0.2, 0.4, 0.4, 0.4, 0.3, 0.2, 0.3, 0.1, 0.2, 0.2, 0.3, 0.3], "forecast": 0.2, "id": "chart-3", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.3, "unit": "%"}, {"actuals": [2.8, 3.0, 3.1, 3.0, 3.2, 3.3, 3.4, 3.3, 3.3, 3.0, 3.1, 3.3], "forecast": 3.3, "id": "chart-4", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 3.3, "unit": "%"}, {"actuals": [2.9, 2.7, 2.7, 2.7, 4.3, 4.4, 4.4, 3.4, 3.6, 3.3, 2.5, 2.5], "forecast": 2.5, "id": "chart-5", "labels": ["Jul \u002725", "Oct \u002725", "Oct \u002725", "Oct \u002725", "Jan \u002725", "Jan \u002726", "Jan \u002725", "Apr \u002725", "Apr \u002726", "Apr \u002725", "Jul \u002725", "Jul \u002726"], "latest_actual": 2.5, "unit": "%"}, {"actuals": [3.7, 3.7, 3.8, 3.7, 3.6, 3.5, 3.6, 6.3, 6.4, 6.1, 2.2, 1.8], "forecast": null, "id": "chart-6", "labels": ["Jul 01", "Oct 01", "Oct 01", "Oct 01", "Jan 01", "Jan 01", "Jan 01", "Apr 01", "Apr 01", "Apr 01", "Jul 01", "Jul 01"], "latest_actual": 1.8, "unit": "%"}, {"actuals": [0.2, 0.4, 0.3, 0.4, 0.7, 0.4, 0.4, -0.1, 0.2, 0.3, 0.5, 0.3], "forecast": 0.0, "id": "chart-7", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.3, "unit": "%"}, {"actuals": [2.8, 2.9, 2.8, 2.8, 3.5, 3.8, 4.1, 3.7, 3.7, 3.4, 3.6, 3.8], "forecast": null, "id": "chart-8", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 3.8, "unit": "%"}, {"actuals": [5.3, -1.4, 0.0, -1.4, 0.8, 7.9, -4.5, 0.3, 1.1, 0.0, 1.8, 0.2], "forecast": -0.5, "id": "chart-9", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.2, "unit": "%"}, {"actuals": [6.6, -2.5, 0.5, -1.2, -0.3, 8.1, -4.6, 0.3, 1.3, 0.1, 2.2, 0.4], "forecast": null, "id": "chart-10", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.4, "unit": "%"}, {"actuals": [0.5, 0.9, 0.4, 0.8, 0.9, 1.1, 1.3, 0.6, 0.4, 0.3, 0.5, 0.5], "forecast": 0.4, "id": "chart-11", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 0.5, "unit": "%"}, {"actuals": [1.3, 1.2, 1.4, 1.3, 1.3, 1.0, 1.0, 1.1, 0.9, 1.2, 1.4, 1.9], "forecast": 1.9, "id": "chart-12", "labels": ["Jan \u002725", "Apr \u002725", "Apr \u002725", "Jul \u002725", "Jul \u002725", "Oct \u002725", "Oct \u002725", "Jan \u002726", "Jan \u002725", "Apr \u002726", "Apr \u002725", "Jul \u002726"], "latest_actual": 1.9, "unit": "%"}, {"actuals": [0.7, 0.3, 0.3, 0.1, 0.1, 0.1, 0.1, 0.6, 0.6, 0.4, 0.5, 0.7], "forecast": 0.7, "id": "chart-13", "labels": ["Jan \u002725", "Apr \u002725", "Apr \u002725", "Jul \u002725", "Jul \u002725", "Oct \u002725", "Oct \u002725", "Jan \u002726", "Jan \u002725", "Apr \u002726", "Apr \u002725", "Jul \u002726"], "latest_actual": 0.7, "unit": "%"}, {"actuals": [4.4, 1.4, 0.7, 0.5, 2.0, 1.6, 2.1, 1.5, 1.5, 2.2, 3.4, 4.3], "forecast": 4.3, "id": "chart-14", "labels": ["Jul 01", "Oct 01", "Oct 01", "Oct 01", "Jan 01", "Jan 01", "Jan 01", "Apr 01", "Apr 01", "Apr 01", "Jul 01", "Jul 01"], "latest_actual": 4.3, "unit": "%"}, {"actuals": [0.7, 0.6, 0.0, 0.6, 3.3, -1.1, 1.6, 0.9, 0.2, 1.6, 0.5, 1.2], "forecast": null, "id": "chart-15", "labels": ["Nov \u002725", "Dec \u002725", "Jan \u002726", "Feb \u002726", "Mar \u002726", "Apr \u002726", "May \u002726", "Jun \u002726", "Jul \u002726", "Aug \u002726", "Sep \u002726", "Oct \u002726"], "latest_actual": 1.2, "unit": "%"}];
 chartData.forEach(ch=>{
   const canvas = document.getElementById(ch.id);
   if(!canvas) return;
