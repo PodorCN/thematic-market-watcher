@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Global Economic Calendar — 2026-12-26 to 2026-12-31 | PodorM</title>
+<title>Global Economic Calendar — 2026-12-27 to 2026-12-31 | PodorM</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
@@ -134,10 +134,10 @@
   <div class="section-head">
     <h2>Global Economic Calendar</h2>
     <div class="rule-fade"></div>
-    <span class="caption">2026-12-26 to 2026-12-31</span>
+    <span class="caption">2026-12-27 to 2026-12-31</span>
     <div class="snapshot-control">
       <label for="snapshotDate">View snapshot</label>
-      <select id="snapshotDate" aria-label="View calendar snapshot by date"><option value="2026-12-26">2026-12-26</option></select>
+      <select id="snapshotDate" aria-label="View calendar snapshot by date"><option value="2026-12-27">2026-12-27</option></select>
     </div>
   </div>
 </section>
@@ -502,7 +502,7 @@
 
 <script>
 const snapshotSelect = document.getElementById('snapshotDate');
-const currentSnapshot = "2026-12-26";
+const currentSnapshot = "2026-12-27";
 const isArchivedSnapshot = /\/economic-calendar\/archive\/[^/]+\.html$/.test(window.location.pathname);
 const snapshotManifestURL = isArchivedSnapshot ? '../../data/economic-calendar/dates.json' : 'data/economic-calendar/dates.json';
 
