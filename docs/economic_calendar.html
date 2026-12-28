@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Global Economic Calendar — 2026-12-27 to 2026-12-31 | PodorM</title>
+<title>Global Economic Calendar — 2026-12-28 to 2026-12-31 | PodorM</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
@@ -134,10 +134,10 @@
   <div class="section-head">
     <h2>Global Economic Calendar</h2>
     <div class="rule-fade"></div>
-    <span class="caption">2026-12-27 to 2026-12-31</span>
+    <span class="caption">2026-12-28 to 2026-12-31</span>
     <div class="snapshot-control">
       <label for="snapshotDate">View snapshot</label>
-      <select id="snapshotDate" aria-label="View calendar snapshot by date"><option value="2026-12-27">2026-12-27</option></select>
+      <select id="snapshotDate" aria-label="View calendar snapshot by date"><option value="2026-12-28">2026-12-28</option></select>
     </div>
   </div>
 </section>
@@ -348,7 +348,7 @@
 
 
       <div class="timeline-region" data-region="us">
-        <div class="timeline-region-head"><span>United States</span><span class="timeline-region-count">1 events</span></div>
+        <div class="timeline-region-head"><span>United States</span><span class="timeline-region-count">2 events</span></div>
 
         <div class="timeline-wrap">
         <table>
@@ -375,6 +375,18 @@
             <td style="font-family:var(--font-mono); font-weight:700;">—</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">56.6</td>
             <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">57.4</td>
+          </tr>
+
+
+
+          <tr class="high" data-impact="HIGH" data-currency="USD" data-search="fomc minutes usd us" style="border-left:4px solid #e85d5d;">
+            <td class="time">2:00 PM</td>
+            <td><img src="https://flagcdn.com/w20/us.png" srcset="https://flagcdn.com/w40/us.png 2x" width="20" height="15" alt="USD" class="flag-img" style="margin-right:6px;"><span class="cur">USD</span></td>
+            <td><span class="importance importance-high" aria-label="High importance">★★★</span></td>
+            <td class="event-name">FOMC Minutes</td>
+            <td style="font-family:var(--font-mono); font-weight:700;">—</td>
+            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">—</td>
+            <td style="font-family:var(--font-mono); color:var(--color-neutral-400)">—</td>
           </tr>
 
           </tbody>
@@ -502,7 +514,7 @@
 
 <script>
 const snapshotSelect = document.getElementById('snapshotDate');
-const currentSnapshot = "2026-12-27";
+const currentSnapshot = "2026-12-28";
 const isArchivedSnapshot = /\/economic-calendar\/archive\/[^/]+\.html$/.test(window.location.pathname);
 const snapshotManifestURL = isArchivedSnapshot ? '../../data/economic-calendar/dates.json' : 'data/economic-calendar/dates.json';
 
